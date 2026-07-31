@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NITRIS - Student Portal</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+
+  <!-- ===== Header ===== -->
+  <header class="top-header">
+    <div class="header-left">
+      <div class="logo"><span>N</span>ITRI<span>S</span></div>
+      <button class="hamburger-btn" title="Menu">&#9776;</button>
+      <button class="nav-trigger" id="academic-trigger" onclick="toggleMega()">
+        Academic <span>&#9662;</span>
+      </button>
+    </div>
+
+    <div class="header-right">
+      <div class="clock">
+        <div class="date-line" id="clock-date">-</div>
+        <div class="time-line" id="clock-time">-</div>
+      </div>
+      <button class="icon-btn" title="Messages">&#128172;</button>
+      <button class="avatar-btn" id="profile-avatar-btn" onclick="toggleProfile()">
+        <img id="profile-avatar-img" src="" alt="Profile">
+      </button>
+    </div>
+
+    <!-- Mega menu (Academic dropdown) -->
+    <div class="mega-menu" id="mega-menu">
+      <div class="mega-menu-grid" id="mega-menu-container"></div>
+    </div>
+
+    <!-- Profile dropdown -->
+    <div class="profile-dropdown" id="profile-dropdown">
+      <div class="profile-dropdown-head">
+        <img id="profile-dropdown-photo" src="" alt="Profile">
+        <div>
+          <div class="name" id="profile-dropdown-name">-</div>
+          <div class="degree" id="profile-dropdown-degree">-</div>
+        </div>
+      </div>
+      <div class="profile-dropdown-menu">
+        <button onclick="goProfile()">&#128100; My Profile</button>
+        <button onclick="selectModule('')">&#9881; Account Settings</button>
+        <button onclick="selectModule('')">&#9211; Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Body ===== -->
+  <div class="body-wrap">
+    <aside class="sidebar" id="sidebar"></aside>
+
+    <main class="content">
+      <div class="content-header" id="content-header"></div>
+      <div class="content-body" id="content-body"></div>
+      <div class="footer-note">
+        All Rights Reserved by NIT Rourkela. Designed and Developed by
+        <a href="#" onclick="return false;">Centre for Automation Technology</a>.
+      </div>
+    </main>
+  </div>
+
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
